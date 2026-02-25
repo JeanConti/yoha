@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yohana Becerra - Contadora Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'body': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'gold': '#C9A962',
+                        'gold-light': '#E8D5A3',
+                        'dark': '#1A1A1A',
+                        'dark-secondary': '#2D2D2D',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1A1A1A 0%, #2D2D2D 100%);
+        }
+
+        .hero-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A962' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+
+<body class="font-body text-gray-700">
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 gradient-bg/95 backdrop-blur-sm border-b border-gold/20">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gold rounded-full flex items-center justify-center">
+                    <span class="text-dark font-display font-bold text-lg">YB</span>
+                </div>
+                <span class="text-dark font-display font-semibold text-xl">Yohana Becerra</span>
+            </div>
+            <nav class="hidden md:flex gap-8">
+                <a href="#servicios" class="text-dark hover:text-gold transition font-medium">Servicios</a>
+                <a href="#sobre-mi" class="text-dark hover:text-gold transition font-medium">Sobre Mí</a>
+                <a href="#testimonios" class="text-dark hover:text-gold transition font-medium">Testimonios</a>
+                <a href="#contacto" class="text-dark hover:text-gold transition font-medium">Contacto</a>
+            </nav>
+            <a href="#contacto"
+                class="bg-gold text-dark px-5 py-2 rounded-full font-medium hover:bg-gold-light transition">
+                Consulta Gratis
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="gradient-bg hero-pattern min-h-screen flex items-center pt-20">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <p class="text-gold font-medium mb-4 tracking-wider uppercase text-sm">Contadora Público Certificada</p>
+                <h1 class="text-5xl md:text-6xl font-display font-bold text-white leading-tight mb-6">
+                    Tu finanzas en <span class="text-gold">manos expertas</span>
+                </h1>
+                <p class="text-gray-400 text-lg mb-8 leading-relaxed max-w-lg">
+                    Más de 15 años ayudando a empresas y particulares a optimizar su gestión financiera.
+                    Contabilidad clara, impuestos simplificados y paz mental para tu negocio.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contacto"
+                        class="bg-gold text-dark px-8 py-4 rounded-full font-semibold text-center hover:bg-gold-light transition">
+                        Agenda tu Consulta
+                    </a>
+                    <a href="#servicios"
+                        class="border border-gold text-gold px-8 py-4 rounded-full font-semibold text-center hover:bg-gold hover:text-dark transition">
+                        Ver Servicios
+                    </a>
+                </div>
+                <div class="flex items-center gap-8 mt-10 pt-10 border-t border-gray-800">
+                    <div>
+                        <p class="text-3xl font-display font-bold text-white">500+</p>
+                        <p class="text-gray-500 text-sm">Clientes satisfechos</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-display font-bold text-white">15+</p>
+                        <p class="text-gray-500 text-sm">Años de experiencia</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-display font-bold text-white">100%</p>
+                        <p class="text-gray-500 text-sm">Profesional</p>
+                    </div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 relative">
+                <div class="relative z-10">
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=700&fit=crop"
+                        alt="Contador profesional" class="rounded-2xl shadow-2xl w-full object-cover">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-dark-secondary p-6 rounded-xl shadow-xl z-20">
+                    <div class="flex items-center gap-3">
+                        <div class="text-gold">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-white font-semibold">4.9/5</p>
+                            <p class="text-gray-400 text-sm">Calificación</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-24 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="text-gold font-medium mb-4 tracking-wider uppercase text-sm">Servicios</p>
+                <h2 class="text-4xl font-display font-bold text-dark">Soluciones financieras a tu medida</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition border-t-4 border-gold">
+                    <div class="w-14 h-14 bg-gold/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-dark mb-3">Contabilidad General</h3>
+                    <p class="text-gray-600 mb-4">Registros contables, estados financieros, balances y reportes
+                        mensuales para mantener el control de tu negocio.</p>
+                    <ul class="space-y-2 text-gray-500 text-sm">
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Estados financieros
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Libro mayor
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Conciliación bancaria
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition border-t-4 border-gold">
+                    <div class="w-14 h-14 bg-gold/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2zM10 8.5a.5.5 0 11-1 0 .5.5 0 011 0zm5 5a.5.5 0 11-1 0 .5.5 0 011 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-dark mb-3">Asesoría Fiscal</h3>
+                    <p class="text-gray-600 mb-4">Planificación fiscal, declaraciones de impuestos y optimización de
+                        cargas tributarias para empresas y particulares.</p>
+                    <ul class="space-y-2 text-gray-500 text-sm">
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Declaración de renta
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> IVA e impuestos
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Planificación fiscal
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition border-t-4 border-gold">
+                    <div class="w-14 h-14 bg-gold/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-dark mb-3">Consultoría Financiera</h3>
+                    <p class="text-gray-600 mb-4">Análisis de rentabilidad, presupuestos y estrategias para el
+                        crecimiento financiero de tu empresa.</p>
+                    <ul class="space-y-2 text-gray-500 text-sm">
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Análisis de costos
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Flujo de caja
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Planificación financiera
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition border-t-4 border-gold">
+                    <div class="w-14 h-14 bg-gold/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-dark mb-3">Desarrollo Web</h3>
+                    <p class="text-gray-600 mb-4">Creación de sitios web, aplicaciones web y soluciones digitales
+                        personalizadas para tu negocio.</p>
+                    <ul class="space-y-2 text-gray-500 text-sm">
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Sitios web profesionales
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Tiendas online (E-commerce)
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-gold">✓</span> Sistemas personalizados
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi" class="py-24 gradient-bg">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&h=700&fit=crop"
+                    alt="Carlos Mendoza" class="rounded-2xl shadow-2xl w-full object-cover">
+                <div class="absolute -bottom-4 -right-4 bg-gold text-dark p-4 rounded-xl">
+                    <p class="font-display font-bold text-2xl">CPA</p>
+                    <p class="text-sm">Certificado</p>
+                </div>
+            </div>
+            <div>
+                <p class="text-gold font-medium mb-4 tracking-wider uppercase text-sm">Sobre Mí</p>
+                <h2 class="text-4xl font-display font-bold text-white mb-6">
+                    Comprometido con tu éxito financiero
+                </h2>
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                    Soy Yohana Becerra, contador público con más de 15 años de experiencia ayudando
+                    a empresas de todos los tamaños a optimizar su gestión financiera. Mi enfoque
+                    combina profesionalismo con un servicio personalizado.
+                </p>
+                <p class="text-gray-400 mb-8 leading-relaxed">
+                    Creo que la contabilidad no debería ser un dolor de cabeza. Mi misión es
+                    simplificar tus finanzas para que puedas concentrarte en hacer crecer tu negocio
+                    con tranquilidad.
+                </p>
+                <div class="grid grid-cols-2 gap-6 mb-8">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center">
+                            <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="text-white">Licenciado en Contabilidad</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center">
+                            <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="text-white">Master en Finanzas</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center">
+                            <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="text-white">Miembro CPC</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center">
+                            <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="text-white">15+ años experiencia</span>
+                    </div>
+                </div>
+                <a href="#contacto"
+                    class="inline-flex items-center gap-2 text-gold font-semibold hover:gap-4 transition">
+                    Conocer más sobre mí
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="text-gold font-medium mb-4 tracking-wider uppercase text-sm">Testimonios</p>
+                <h2 class="text-4xl font-display font-bold text-dark">Lo que dicen mis clientes</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex gap-1 mb-4">
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Carlos transformó la manera de manejar nuestras finanzas.
+                        Ahora tenemos claridad total sobre nuestra situación económica y hemos reducido nuestros
+                        impuestos legalmente."</p>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-12 h-12 bg-dark rounded-full flex items-center justify-center text-white font-bold">
+                            MR
+                        </div>
+                        <div>
+                            <p class="font-semibold text-dark">María Rodríguez</p>
+                            <p class="text-gray-500 text-sm">Directora, TechSolutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex gap-1 mb-4">
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Excelente profesional. Me ayudó a organizar las finanzas de mi
+                        pequeño negocio y ahora puedo tomar decisiones informadas. Totalmente recomendado."</p>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-12 h-12 bg-dark rounded-full flex items-center justify-center text-white font-bold">
+                            JL
+                        </div>
+                        <div>
+                            <p class="font-semibold text-dark">Juan López</p>
+                            <p class="text-gray-500 text-sm">Emprendedor</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex gap-1 mb-4">
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                        <svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Desde que trabaja con Carlos, nuestra empresa ha incrementado
+                        su rentabilidad. Su conocimiento fiscal es impecable y siempre está disponible para aclarar
+                        dudas."</p>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-12 h-12 bg-dark rounded-full flex items-center justify-center text-white font-bold">
+                            PG
+                        </div>
+                        <div>
+                            <p class="font-semibold text-dark">Pedro García</p>
+                            <p class="text-gray-500 text-sm">CEO, Constructora García</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-24 gradient-bg hero-pattern">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <p class="text-gold font-medium mb-4 tracking-wider uppercase text-sm">Contacto</p>
+                <h2 class="text-4xl font-display font-bold text-white mb-4">¿Listo para ordenar tus finanzas?</h2>
+                <p class="text-gray-400 text-lg">Agenda tu consulta gratuita de 30 minutos</p>
+            </div>
+            <div class="bg-dark-secondary p-8 md:p-12 rounded-2xl shadow-2xl">
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-white mb-2 text-sm font-medium">Nombre completo</label>
+                            <input type="text"
+                                class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-white mb-2 text-sm font-medium">Teléfono</label>
+                            <input type="tel"
+                                class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-white mb-2 text-sm font-medium">Email</label>
+                        <input type="email"
+                            class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-white mb-2 text-sm font-medium">Tipo de servicio</label>
+                        <select
+                            class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition">
+                            <option>Selecciona una opción</option>
+                            <option>Contabilidad General</option>
+                            <option>Asesoría Fiscal</option>
+                            <option>Consultoría Financiera</option>
+                            <option>Desarrollo Web</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-white mb-2 text-sm font-medium">Mensaje</label>
+                        <textarea rows="4"
+                            class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition"
+                            placeholder="Cuéntame sobre tu situación financiera..."></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-gold text-dark py-4 rounded-lg font-semibold text-lg hover:bg-gold-light transition">
+                        Solicitar Consulta Gratis
+                    </button>
+                </form>
+                <div
+                    class="mt-8 pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center gap-4">
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                        <span>normascontables2013@gmail.com</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        <span>+34 600 000 000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark py-12 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gold rounded-full flex items-center justify-center">
+                            <span class="text-dark font-display font-bold text-lg">CM</span>
+                        </div>
+                        <span class="text-white font-display font-semibold text-xl">Carlos Mendoza</span>
+                    </div>
+                    <p class="text-gray-400 max-w-md">Contador público comprometido con tu éxito financiero. Más de 15
+                        años de experiencia al servicio de empresas y particulares.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Enlaces</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#servicios" class="text-gray-400 hover:text-gold transition">Servicios</a></li>
+                        <li><a href="#sobre-mi" class="text-gray-400 hover:text-gold transition">Sobre Mí</a></li>
+                        <li><a href="#testimonios" class="text-gray-400 hover:text-gold transition">Testimonios</a></li>
+                        <li><a href="#contacto" class="text-gray-400 hover:text-gold transition">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Horario</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Lunes - Viernes</li>
+                        <li>9:00 - 18:00</li>
+                        <li class="pt-2">Sábados</li>
+                        <li>10:00 - 14:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">© 2026 Yohana Becerra. Todos los derechos reservados.</p>
+                <div class="flex gap-4">
+                    <a href="#"
+                        class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-gray-400 hover:bg-gold hover:text-dark transition">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                        </svg>
+                    </a>
+                    <a href="#"
+                        class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-gray-400 hover:bg-gold hover:text-dark transition">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
