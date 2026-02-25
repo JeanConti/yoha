@@ -42,19 +42,19 @@
 
 <body class="font-body text-gray-700">
     <!-- Header -->
-    <header class="fixed w-full top-0 z-50 gradient-bg/95 backdrop-blur-sm border-b border-gold/20">
+    <header class="fixed w-full top-0 z-50 bg-dark/95 backdrop-blur-sm border-b border-gray-800">
         <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
             <div class="flex items-center gap-3">
                 <div class="w-10 h-10 bg-gold rounded-full flex items-center justify-center">
                     <span class="text-dark font-display font-bold text-lg">YB</span>
                 </div>
-                <span class="text-dark font-display font-semibold text-xl">Yohana Becerra</span>
+                <span class="text-white font-display font-semibold text-xl">Yohana Becerra</span>
             </div>
             <nav class="hidden md:flex gap-8">
-                <a href="#servicios" class="text-dark hover:text-gold transition font-medium">Servicios</a>
-                <a href="#sobre-mi" class="text-dark hover:text-gold transition font-medium">Sobre Mí</a>
-                <a href="#testimonios" class="text-dark hover:text-gold transition font-medium">Testimonios</a>
-                <a href="#contacto" class="text-dark hover:text-gold transition font-medium">Contacto</a>
+                <a href="#servicios" class="text-gray-300 hover:text-gold transition font-medium">Servicios</a>
+                <a href="#sobre-mi" class="text-gray-300 hover:text-gold transition font-medium">Sobre Mí</a>
+                <a href="#testimonios" class="text-gray-300 hover:text-gold transition font-medium">Testimonios</a>
+                <a href="#contacto" class="text-gray-300 hover:text-gold transition font-medium">Contacto</a>
             </nav>
             <a href="#contacto"
                 class="bg-gold text-dark px-5 py-2 rounded-full font-medium hover:bg-gold-light transition">
@@ -257,7 +257,7 @@
                                     d="M5 13l4 4L19 7" />
                             </svg>
                         </div>
-                        <span class="text-white">Licenciado en Contabilidad</span>
+                        <span class="text-white">Licenciada en Contabilidad</span>
                     </div>
                     <div class="flex items-center gap-3">
                         <div class="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center">
@@ -430,27 +430,30 @@
                 <p class="text-gray-400 text-lg">Agenda tu consulta gratuita de 30 minutos</p>
             </div>
             <div class="bg-dark-secondary p-8 md:p-12 rounded-2xl shadow-2xl">
-                <form class="space-y-6">
+                <form action="https://formsubmit.co/normascontables2013@gmail.com" method="POST" class="space-y-6">
+                    <input type="hidden" name="_subject" value="Nuevo mensaje de contacto - Yohana Becerra">
+                    <input type="text" name="_honey" style="display:none">
+                    <input type="hidden" name="_captcha" value="false">
                     <div class="grid md:grid-cols-2 gap-6">
                         <div>
                             <label class="block text-white mb-2 text-sm font-medium">Nombre completo</label>
-                            <input type="text"
+                            <input type="text" name="nombre"
                                 class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition">
                         </div>
                         <div>
                             <label class="block text-white mb-2 text-sm font-medium">Teléfono</label>
-                            <input type="tel"
+                            <input type="tel" name="telefono"
                                 class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition">
                         </div>
                     </div>
                     <div>
                         <label class="block text-white mb-2 text-sm font-medium">Email</label>
-                        <input type="email"
+                        <input type="email" name="email" required
                             class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition">
                     </div>
                     <div>
                         <label class="block text-white mb-2 text-sm font-medium">Tipo de servicio</label>
-                        <select
+                        <select name="servicio"
                             class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition">
                             <option>Selecciona una opción</option>
                             <option>Contabilidad General</option>
@@ -462,7 +465,7 @@
                     </div>
                     <div>
                         <label class="block text-white mb-2 text-sm font-medium">Mensaje</label>
-                        <textarea rows="4"
+                        <textarea name="mensaje" rows="4"
                             class="w-full px-4 py-3 rounded-lg bg-dark border border-gray-700 text-white focus:border-gold focus:outline-none transition"
                             placeholder="Cuéntame sobre tu situación financiera..."></textarea>
                     </div>
@@ -485,7 +488,7 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                         </svg>
-                        <span>+34 600 000 000</span>
+                        <span>+33 7 60 74 34 07</span>
                     </div>
                 </div>
             </div>
